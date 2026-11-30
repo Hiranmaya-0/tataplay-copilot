@@ -1,6 +1,6 @@
-# Overview
+-> Overview
 
-**Tata Play Subscriber Retention & Support Copilot**
+"Tata Play Subscriber Retention & Support Copilot"
 
 This capstone turns synthetic subscriber, recharge and support exports into a retention worklist and a support copilot. It cleans the exports and checks revenue in SQLite, predicts April 2026 churn from data available through March 31, estimates next-cycle spend, ranks revenue at risk, and generates policy-backed briefs. The support workflow classifies tickets, validates extracted fields and answers questions against five local policy documents.
 
@@ -484,12 +484,4 @@ The rules below apply in order within the model-driven workflow. The priority li
 
 On this build TP01015 scored **0.4021** and was counted as High. This gives 14 High and 1 Medium, with 6 free add-on recommendations, consistent with the threshold and the illustrative boundary case. The tests independently check all 15 actions against the policy decision order.
 
-# Limitations and Next Steps
 
-1. The data generator controls how churn and spend relate to the predictors. Validate predictive accuracy and error costs on real, consented, representative longitudinal data before operational use.
-2. The experiment uses a single observation and label window. Use chronological backtests over several months and monitor calibration and service behaviour by cohort.
-3. The cost function uses fixed mistake costs and assumes the same cost across subscribers. Measure offer response and incremental retention before allocating a production budget.
-4. The ranked list uses a retrospective churn test cohort. The separate spend split can include continuing subscribers who are in the churn test set, so a prospective pilot or joint temporal holdout is needed to measure the combined ranking.
-5. The deterministic mock tests prompt formatting, retry behaviour and grounding on a fixed dataset. A real model would need independent evaluation for paraphrases, multilingual complaints, schema failures and unsupported responses.
-6. The rejection threshold has a margin of only about 0.03 on a 16-question fixture. Recalibrate with a larger set of answerable, unanswerable and borderline questions.
-7. A brief recommends an action based on supplied risk and account facts. The desk still needs to check prior-offer history, active offers and the separate closure-request rule before approval.
