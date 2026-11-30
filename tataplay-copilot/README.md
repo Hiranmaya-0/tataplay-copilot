@@ -485,3 +485,5 @@ The rules below apply in order within the model-driven workflow. The priority li
 On this build TP01015 scored **0.4021** and was counted as High. This gives 14 High and 1 Medium, with 6 free add-on recommendations, consistent with the threshold and the illustrative boundary case. The tests independently check all 15 actions against the policy decision order.
 
 
+-> End of README.md
+
